@@ -14,3 +14,4 @@ $ jupyter notebook --ip=0.0.0.0 --no-browser
 
 ## Inspirações
 https://www.pluralsight.com/guides/deep-learning-model-perform-binary-classification
+https://machinelearningmastery.com/tensorflow-tutorial-deep-learning-with-tf-keras/
